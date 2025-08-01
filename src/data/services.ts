@@ -1,0 +1,90 @@
+export const services = [
+  {
+    id: '1',
+    name: 'Cleaning',
+    icon: 'Sparkles',
+    price: 50,
+    description: 'Professional home cleaning service',
+    color: 'bg-blue-500',
+  },
+  {
+    id: '2',
+    name: 'Plumber',
+    icon: 'Wrench',
+    price: 80,
+    description: 'Expert plumbing repairs and installations',
+    color: 'bg-indigo-500',
+  },
+  {
+    id: '3',
+    name: 'Electrician',
+    icon: 'Zap',
+    price: 90,
+    description: 'Electrical installations and repairs',
+    color: 'bg-yellow-500',
+  },
+  {
+    id: '4',
+    name: 'Painter',
+    icon: 'Palette',
+    price: 70,
+    description: 'Professional painting services',
+    color: 'bg-pink-500',
+  },
+  {
+    id: '5',
+    name: 'Carpenter',
+    icon: 'Hammer',
+    price: 85,
+    description: 'Furniture and carpentry work',
+    color: 'bg-amber-600',
+  },
+  {
+    id: '6',
+    name: 'Gardener',
+    icon: 'TreePine',
+    price: 60,
+    description: 'Garden maintenance and landscaping',
+    color: 'bg-green-500',
+  },
+  {
+    id: '7',
+    name: 'Tailor',
+    icon: 'Scissors',
+    price: 40,
+    description: 'Clothing alterations and repairs',
+    color: 'bg-purple-500',
+  },
+  {
+    id: '8',
+    name: 'Maid',
+    icon: 'Home',
+    price: 45,
+    description: 'Regular housekeeping service',
+    color: 'bg-rose-500',
+  },
+  {
+    id: '9',
+    name: 'Driver',
+    icon: 'Car',
+    price: 30,
+    description: 'Personal driving service',
+    color: 'bg-cyan-500',
+  },
+];
+
+export const timeSlots = [
+  '08:00', '08:30', '09:00', '09:30', '10:00', '10:30',
+  '11:00', '11:30', '12:00', '12:30', '13:00', '13:30',
+  '14:00', '14:30', '15:00', '15:30', '16:00', '16:30',
+  '17:00', '17:30', '18:00', '18:30', '19:00', '19:30',
+];
+
+export const mockWorker = {
+  id: '1',
+  name: 'John Smith',
+  rating: 4.8,
+  reviews: 156,
+  experience: '5 years',
+  avatar: 'https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=400',
+};
